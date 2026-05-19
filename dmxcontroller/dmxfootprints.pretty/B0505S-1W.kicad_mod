@@ -1,0 +1,180 @@
+(footprint "B0505S-1W"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "4-pin Resistor SIP pack")
+	(tags "R")
+	(property "Reference" "REF**"
+		(at 4 -4.5 0)
+		(layer "F.SilkS")
+		(uuid "78efb943-fc1d-40e7-be91-c544b7c8c3c0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "B0505S-1W"
+		(at 5.08 3.5 0)
+		(layer "F.Fab")
+		(uuid "30f1160c-23ae-4fcc-a1c4-c1845b2b8c1f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ae9c0eaa-3f3a-4f3e-97b8-6b2ac564b273")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e689ea6d-9c61-46ff-9b1f-e1a37da421d7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "resistor/array_SIP_THT"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "81fd1d1f-6837-4f6a-9001-12a38b96b94a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 1.27 -3.5)
+		(end 1.27 2.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "23098e4c-e704-47e0-8d18-c0ac7d67feed")
+	)
+	(fp_rect
+		(start -2 -3.5)
+		(end 9.5 2.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "bf5c09f7-7528-4fee-8ac6-27bf112a810a")
+	)
+	(fp_rect
+		(start -2.5 -4)
+		(end 10 3.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "08af2451-ad6b-4d45-88a7-466deeacb379")
+	)
+	(fp_line
+		(start 1.27 -1.25)
+		(end 1.27 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "434f5892-3e2a-4732-9fc4-bc7a43b3e14a")
+	)
+	(fp_rect
+		(start -2 -3.5)
+		(end 9.5 2.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "9be85911-118d-4250-854c-4eb158b3ce57")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 5.08 0 0)
+		(layer "F.Fab")
+		(uuid "72ef52df-6d10-4c15-a320-5989cb3c49b1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 1.47)
+		(size 1.6 1.6)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ef5b356b-0526-4914-b5ba-4e04b2b11b2e")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 1.47)
+		(size 1.6 1.6)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "55491332-132c-4cab-8c91-db02f0b5812c")
+	)
+	(pad "3" thru_hole circle
+		(at 5.08 1.47)
+		(size 1.6 1.6)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c0bc4cd9-c675-42a0-ac8c-fd6746c1caaf")
+	)
+	(pad "4" thru_hole circle
+		(at 7.62 1.47)
+		(size 1.6 1.6)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "00b37d2f-a86c-4dd9-a30e-ff3c67732295")
+	)
+	(group ""
+		(uuid "db713655-5247-452e-8a8f-5bc577f8d8ab")
+		(members "00b37d2f-a86c-4dd9-a30e-ff3c67732295" "55491332-132c-4cab-8c91-db02f0b5812c"
+			"c0bc4cd9-c675-42a0-ac8c-fd6746c1caaf" "ef5b356b-0526-4914-b5ba-4e04b2b11b2e"
+		)
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Array_SIP4.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
